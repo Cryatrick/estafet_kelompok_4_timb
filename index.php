@@ -1,8 +1,5 @@
-<!-- dibuat oleh Dzaky Alfarisi _2532072 -->
 <?php
 include "db.php";
-$result = mysqli_query($conn,"SELECT * FROM mahasiswa");
-?>
 
 $query = "SELECT * FROM krs";
 $result = mysqli_query($conn, $query);
@@ -34,13 +31,13 @@ $result = mysqli_query($conn, $query);
 
 <table>
     <tr>
-        <th>NPM</th>
-        <th>NAMA</th>
+        <th>No</th>
+        <th>Nama</th>
+        <th>NIM</th>
         <th>Prodi</th>
-        <th>MAHASISWA PAS POTO</th>
-        <th>MAHASISWA IPK</th>
-        <th>TEMPAT LAHIR</th>
-        <th>Tanggal lahir</th>
+        <th>Semester</th>
+        <th>Mata Kuliah</th>
+        <th>SKS</th>
     </tr>
 
     <?php

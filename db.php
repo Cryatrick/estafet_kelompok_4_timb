@@ -1,6 +1,6 @@
 <!-- dibuat oleh Dzaky Alfarisi _2532072 -->
 <?php
-$host = 'localhost';
+$host = '10.11.11.78';
 $user = 'estafet_user';
 $pass = 'Qwerty123$%';
 $db = 'estafet_db';
